@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiProjekt.MainPage">
+
+    <Grid RowDefinitions="*, Auto, *" BackgroundColor="#f0f0f0">
+        <VerticalStackLayout Grid.Row="1" Spacing="20" HorizontalOptions="Center">
+
+            <Label Text="Vítejte v aplikaci" 
+                   FontSize="24" HorizontalOptions="Center" />
+
+            <Label Text="Šimon Karásek" 
+                   FontSize="60" 
+                   FontAttributes="Bold" 
+                   TextColor="#512BD4" 
+                   HorizontalOptions="Center" />
+
+            <Button Text="Otevřít Drawer Menu" 
+                    Clicked="OnMenuClicked" 
+                    BackgroundColor="#512BD4" 
+                    TextColor="White" 
+                    Padding="20,10" />
+
+        </VerticalStackLayout>
+    </Grid>
+
+</ContentPage>

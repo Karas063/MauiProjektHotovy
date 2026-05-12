@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="MauiProjekt.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:MauiProjekt"
+    Shell.FlyoutBehavior="Flyout"
+    Title="MauiProjekt">
+
+   <!-- <Shell.FlyoutHeader>
+        <Grid BackgroundColor="#512BD4" HeightRequest="150">
+            <Label Text="Autor: Šimon Karásek" 
+                   TextColor="White" 
+                   FontAttributes="Bold" 
+                   HorizontalOptions="Center" 
+                   VerticalOptions="Center" />
+        </Grid>
+    </Shell.FlyoutHeader>-->
+
+    <FlyoutItem Title="Home">
+        <ShellContent ContentTemplate="{DataTemplate local:MainPage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Info o PC">
+        <ShellContent ContentTemplate="{DataTemplate local:InfoPage}" />
+    </FlyoutItem>
+    
+    <FlyoutItem Title="Snake">
+        <ShellContent ContentTemplate="{DataTemplate local:GamePage}" />
+    </FlyoutItem>
+    
+    <FlyoutItem Title="Calc">
+        <ShellContent ContentTemplate="{DataTemplate local:CalcPage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Kresleni">
+        <ShellContent ContentTemplate="{DataTemplate local:DrawPage}" />
+    </FlyoutItem>
+    
+    <FlyoutItem Title="Kocicky">
+        <ShellContent ContentTemplate="{DataTemplate local:CatFactPage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Hadani cisla">
+        <ShellContent ContentTemplate="{DataTemplate local:GuessPage}" />
+    </FlyoutItem>
+
+
+</Shell>

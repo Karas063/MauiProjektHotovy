@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiProjekt.CalcPage"
+             Title="Kalkulacka">
+
+    <VerticalStackLayout Spacing="10" Padding="30" MaximumWidthRequest="400" HorizontalOptions="Center">
+
+        <Frame BackgroundColor="White" BorderColor="Gray" Padding="10">
+            <Label x:Name="DisplayLabel" Text="0" FontSize="40" HorizontalTextAlignment="End" />
+        </Frame>
+
+        <Grid x:Name="CalcGrid" ColumnSpacing="5" RowSpacing="5">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+        </Grid>
+
+        <Button Text="Smazat (C)" Clicked="OnClear" BackgroundColor="Red" TextColor="White" />
+
+    </VerticalStackLayout>
+</ContentPage>
